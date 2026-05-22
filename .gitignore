@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Private project data
+data_sources/
+outputs/
+memory/
+generated_context/
+temp/
+*.xlsx
+*.xls
+*.pdf
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
